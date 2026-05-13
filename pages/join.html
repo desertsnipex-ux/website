@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sincity Applications</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-nav"><div data-site-nav></div></header>
+    <main>
+      <section class="page-hero framed-hero">
+        <div class="shell hero-shell">
+          <span class="eyebrow">Applications</span>
+          <h1>Enter the city through a cleaner onboarding flow.</h1>
+          <p class="lead">
+            Start with Discord, link your identity, submit whitelist, and move into faction applications through a flow that feels organized from the start.
+          </p>
+        </div>
+      </section>
+      <section class="section section-tight">
+        <div class="shell onboarding-strip">
+          <article class="card premium-card">
+            <span class="pill">1</span>
+            <h3>Join Discord</h3>
+            <p>Enter the community hub and connect your account to the city ecosystem.</p>
+          </article>
+          <article class="card premium-card">
+            <span class="pill">2</span>
+            <h3>Link Identity</h3>
+            <p>Use Discord login so staff can track your profile, Steam hex, and whitelist outcome.</p>
+          </article>
+          <article class="card premium-card">
+            <span class="pill">3</span>
+            <h3>Staff Review</h3>
+            <p>Your submission moves into the review queue with Discord notifications and support follow-up.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section">
+        <div class="shell split-band">
+          <div>
+          <div class="section-heading">
+            <div>
+              <span class="eyebrow">Whitelist</span>
+              <h2>Discord-linked city whitelist</h2>
+            </div>
+            <p>
+              This flow ties your Discord identity to your Steam hex so staff can review it properly, track your status, and keep updates organized.
+            </p>
+          </div>
+          <div data-whitelist-gate></div>
+          <div data-whitelist-status></div>
+          <form class="card stack-form hidden" data-whitelist-form>
+            <div class="join-grid form-grid">
+              <label>
+                Legal Name
+                <input class="search-input auth-input" name="legalName" required />
+              </label>
+              <label>
+                Age
+                <input class="search-input auth-input" name="age" required />
+              </label>
+              <label>
+                Steam Hex ID
+                <input class="search-input auth-input" name="steamHex" placeholder="steam:110000112345678" required />
+              </label>
+            </div>
+            <label>
+              Preferred Playstyle
+              <input class="search-input auth-input" name="playstyle" placeholder="Civilian, police, criminal, business owner..." required />
+            </label>
+            <label>
+              Roleplay Experience
+              <select class="control profile-select" name="experienceLevel" required>
+                <option value="">Select your experience</option>
+                <option value="new">New to roleplay</option>
+                <option value="some">Some experience</option>
+                <option value="experienced">Experienced</option>
+                <option value="veteran">Veteran</option>
+              </select>
+            </label>
+            <label>
+              Weekly Availability
+              <textarea class="auth-textarea" name="availability" placeholder="What days and times are you usually around?" required></textarea>
+            </label>
+            <label class="admin-check">
+              <input type="checkbox" name="rulesAccepted" required />
+              I have read the rules, I agree to follow them, and I understand breaking them can result in punishments up to a full ban.
+            </label>
+            <label>
+              Optional Image Attachment
+              <input class="search-input auth-input" type="file" name="attachment" accept="image/*" />
+            </label>
+            <div data-whitelist-upload-preview></div>
+            <div class="card-actions">
+              <button class="button" type="submit">Submit Whitelist</button>
+            </div>
+          </form>
+          </div>
+          <aside class="application-aside">
+            <article class="card premium-card">
+              <span class="pill">What Staff Check</span>
+              <ul class="mini-list">
+                <li>Clear RP intent and believable playstyle</li>
+                <li>Valid Steam hex linked to your profile</li>
+                <li>Experience level that fits the city</li>
+                <li>Availability and long-term city fit</li>
+                <li>Confirmation that you read and accept the rules</li>
+              </ul>
+            </article>
+            <article class="card premium-card">
+              <span class="pill">After Approval</span>
+              <p>You receive a Discord DM update, your whitelist status updates on your profile, and the city whitelist role can be applied automatically.</p>
+            </article>
+          </aside>
+        </div>
+      </section>
+      <section class="section">
+        <div class="shell join-grid">
+          <article class="card application-card">
+            <span class="pill">Discord</span>
+            <h2>Community Hub</h2>
+            <p>Join the main Sincity Discord for announcements, community access, and everything related to the server.</p>
+            <a class="button button-small" href="https://discord.gg/sincitybd" target="_blank" rel="noreferrer">Join Discord</a>
+          </article>
+          <article class="card application-card">
+            <div class="application-logo-wrap">
+              <img class="application-logo" src="/assets/images/lspd-logo.webp" alt="LSPD logo" />
+            </div>
+            <span class="pill">LSPD</span>
+            <h2>Police Application</h2>
+            <p>Apply for LSPD if you want structured policing, scene-based response, and serious department RP.</p>
+            <a class="button button-small" href="https://forms.gle/FsR161uS4Ab8kg5g8" target="_blank" rel="noreferrer">Open LSPD Form</a>
+          </article>
+          <article class="card application-card">
+            <div class="application-logo-wrap">
+              <img class="application-logo" src="/assets/images/mafia-logo.png" alt="Mafia organization logo" />
+            </div>
+            <span class="pill">Criminal Orgs</span>
+            <h2>Organization Form</h2>
+            <p>Crews and criminal groups can use this form to apply for underworld presence inside the city.</p>
+            <a class="button button-small" href="https://forms.gle/wvqPjHFfw7p4bjcP7" target="_blank" rel="noreferrer">Open Org Form</a>
+          </article>
+          <article class="card application-card">
+            <div class="application-logo-wrap">
+              <img class="application-logo" src="/assets/images/ems-logo.png" alt="EMS logo" />
+            </div>
+            <span class="pill">EMS</span>
+            <h2>Medical Application</h2>
+            <p>Apply for EMS if you want dispatch response, hospital roleplay, and city support scenes.</p>
+            <a class="button button-small" href="https://forms.gle/aNGmjMknoLkTbggz6" target="_blank" rel="noreferrer">Open EMS Form</a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div data-site-footer></div></footer>
+    <script src="/assets/js/data.js"></script>
+    <script type="module" src="/assets/js/app.js?v=20260513b"></script>
+  </body>
+</html>
+
+

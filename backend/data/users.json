@@ -1,0 +1,32 @@
+[
+  {
+    "id": "usr_1778483641866_piip1t",
+    "discordId": "775626400065388606",
+    "discordUsername": "samehada21",
+    "displayName": "SAMEHADA",
+    "avatar": "https://cdn.discordapp.com/avatars/775626400065388606/b5e1fb4f5ee43021b369bca8fe67fc1d.png?size=256",
+    "email": "dsyt.fida@gmail.com",
+    "bio": "",
+    "steamHex": "steam:110000154959891",
+    "role": "admin",
+    "createdAt": "2026-05-11T07:14:01.866Z",
+    "updatedAt": "2026-05-11T23:19:06.823Z",
+    "lastWhitelistStatus": "approved",
+    "lastWhitelistApplicationId": "app_1778483739868_rahaqj"
+  },
+  {
+    "id": "usr_1778543246421_4rbozc",
+    "discordId": "631851991676616735",
+    "discordUsername": "desertsnipex",
+    "displayName": "Desert Snipex",
+    "avatar": "https://cdn.discordapp.com/avatars/631851991676616735/a_76bd7b865653a8b1a3e0ae1eec6c3846.png?size=256",
+    "email": "zakir.milal@gmail.com",
+    "bio": "",
+    "steamHex": "",
+    "role": "admin",
+    "createdAt": "2026-05-11T23:47:26.421Z",
+    "updatedAt": "2026-05-13T20:07:42.584Z",
+    "lastWhitelistStatus": "none",
+    "lastWhitelistApplicationId": ""
+  }
+]

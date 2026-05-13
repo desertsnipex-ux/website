@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sincity RP Features</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Rajdhani:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-nav"><div data-site-nav></div></header>
+    <main>
+      <section class="page-hero">
+        <div class="shell">
+          <span class="eyebrow">Server Features</span>
+          <h1>The reasons people stay in Sincity.</h1>
+          <p class="lead">
+            This page is now focused on your real strengths instead of generic roleplay filler. It is the clearest
+            breakdown of what Sincity actually offers players.
+          </p>
+          <p class="muted" data-product-count></p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell">
+          <div class="filter-bar">
+            <input class="search-input" type="search" placeholder="Search systems..." data-product-search />
+            <select class="control" data-product-category>
+              <option>All</option>
+              <option>Gameplay</option>
+              <option>Lifestyle</option>
+              <option>Support</option>
+              <option>Community</option>
+            </select>
+            <select class="control" data-product-type>
+              <option>All</option>
+              <option>System</option>
+              <option>Experience</option>
+              <option>Operations</option>
+              <option>Live Ops</option>
+            </select>
+            <select class="control" data-product-sort>
+              <option value="popular">Most Popular</option>
+              <option value="name">A-Z</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="shell">
+          <div class="products-grid" data-products-grid></div>
+          <div class="pagination" data-pagination></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div data-site-footer></div></footer>
+    <script src="/assets/js/data.js"></script>
+    <script type="module" src="/assets/js/app.js?v=20260513b"></script>
+  </body>
+</html>
+
+

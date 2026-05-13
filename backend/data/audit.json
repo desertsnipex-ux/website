@@ -1,0 +1,152 @@
+[
+  {
+    "id": "audit_1778521121607_79yxg2",
+    "createdAt": "2026-05-11T17:38:41.607Z",
+    "category": "ticket_create",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778521121604_cgd84y",
+    "targetLabel": "venjox magi",
+    "message": "Support ticket created (staff_report) with image attachment."
+  },
+  {
+    "id": "audit_1778521164781_71agif",
+    "createdAt": "2026-05-11T17:39:24.781Z",
+    "category": "ticket_assignment",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778521121604_cgd84y",
+    "targetLabel": "venjox magi",
+    "message": "Ticket assigned to SAMEHADA."
+  },
+  {
+    "id": "audit_1778521172930_0fnxt4",
+    "createdAt": "2026-05-11T17:39:32.930Z",
+    "category": "ticket_reply",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778521121604_cgd84y",
+    "targetLabel": "venjox magi",
+    "message": "Staff replied to ticket and set status to open."
+  },
+  {
+    "id": "audit_1778521217902_3ytu3o",
+    "createdAt": "2026-05-11T17:40:17.902Z",
+    "category": "ticket_assignment",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778521121604_cgd84y",
+    "targetLabel": "venjox magi",
+    "message": "Ticket assigned to SAMEHADA."
+  },
+  {
+    "id": "audit_1778521226851_vvrxc1",
+    "createdAt": "2026-05-11T17:40:26.851Z",
+    "category": "ticket_reply",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778521121604_cgd84y",
+    "targetLabel": "venjox magi",
+    "message": "Staff replied to ticket and set status to closed."
+  },
+  {
+    "id": "audit_1778538120706_qz2mi6",
+    "createdAt": "2026-05-11T22:22:00.706Z",
+    "category": "ticket_status",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778484871750_6rxt2l",
+    "targetLabel": "asd",
+    "message": "Ticket status updated to closed."
+  },
+  {
+    "id": "audit_1778538125404_745jt2",
+    "createdAt": "2026-05-11T22:22:05.404Z",
+    "category": "ticket_status",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778521121604_cgd84y",
+    "targetLabel": "venjox magi",
+    "message": "Ticket status updated to closed."
+  },
+  {
+    "id": "audit_1778538126445_v0vruc",
+    "createdAt": "2026-05-11T22:22:06.445Z",
+    "category": "ticket_status",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778484871750_6rxt2l",
+    "targetLabel": "asd",
+    "message": "Ticket status updated to closed."
+  },
+  {
+    "id": "audit_1778538128613_rbv067",
+    "createdAt": "2026-05-11T22:22:08.613Z",
+    "category": "ticket_status",
+    "actorId": "usr_1778483641866_piip1t",
+    "actorName": "SAMEHADA",
+    "targetId": "rpt_1778521121604_cgd84y",
+    "targetLabel": "venjox magi",
+    "message": "Ticket status updated to closed."
+  },
+  {
+    "id": "audit_1778543524051_trjgjd",
+    "createdAt": "2026-05-11T23:52:04.051Z",
+    "category": "news_update",
+    "actorId": "usr_1778543246421_4rbozc",
+    "actorName": "Desert Snipex",
+    "targetId": "news",
+    "targetLabel": "EMS Department Forms are open!",
+    "message": "Announcement created."
+  },
+  {
+    "id": "audit_1778605623745_8wfdtp",
+    "createdAt": "2026-05-12T17:07:03.745Z",
+    "category": "store_order_create",
+    "actorId": "usr_1778543246421_4rbozc",
+    "actorName": "Desert Snipex",
+    "targetId": "ord_1778605623743_l1xqyg",
+    "targetLabel": "Citizen Plus",
+    "message": "Store order created via bkash for Citizen Plus."
+  },
+  {
+    "id": "audit_1778605623745_vss6f4",
+    "createdAt": "2026-05-12T17:07:03.745Z",
+    "category": "ticket_create",
+    "actorId": "usr_1778543246421_4rbozc",
+    "actorName": "Desert Snipex",
+    "targetId": "rpt_1778605623744_l3tr6m",
+    "targetLabel": "Purchase Ticket: Citizen Plus",
+    "message": "Automatic purchase ticket created for store order ord_1778605623743_l1xqyg."
+  },
+  {
+    "id": "audit_1778605642674_8nul0j",
+    "createdAt": "2026-05-12T17:07:22.674Z",
+    "category": "store_order_status",
+    "actorId": "usr_1778543246421_4rbozc",
+    "actorName": "Desert Snipex",
+    "targetId": "ord_1778605623743_l1xqyg",
+    "targetLabel": "Citizen Plus",
+    "message": "Store order moved to paid."
+  },
+  {
+    "id": "audit_1778605647248_axlmng",
+    "createdAt": "2026-05-12T17:07:27.248Z",
+    "category": "store_order_status",
+    "actorId": "usr_1778543246421_4rbozc",
+    "actorName": "Desert Snipex",
+    "targetId": "ord_1778605623743_l1xqyg",
+    "targetLabel": "Citizen Plus",
+    "message": "Store order moved to queued_delivery."
+  },
+  {
+    "id": "audit_1778605650946_mu3o1x",
+    "createdAt": "2026-05-12T17:07:30.946Z",
+    "category": "store_order_status",
+    "actorId": "usr_1778543246421_4rbozc",
+    "actorName": "Desert Snipex",
+    "targetId": "ord_1778605623743_l1xqyg",
+    "targetLabel": "Citizen Plus",
+    "message": "Store order moved to delivered."
+  }
+]
